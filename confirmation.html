@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Confirmação - Rock Front-End</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="titulo">Confirme seus dados 🎸</h1>
+  <div id="dados"></div>
+
+  <div class="botoes">
+    <button id="voltar" class="btn">Editar</button>
+    <button id="confirmar" class="btn">Confirmar</button>
+  </div>
+
+  <script>
+    const dados = JSON.parse(localStorage.getItem("dadosForm"));
+    const div = document.getElementById("dados");
+    div.innerHTML = `
+      <p><b>Nome:</b> ${dados.nome}</p>
+      <p><b>Sobrenome:</b> ${dados.sobrenome}</p>
+      <p><b>Email:</b> ${dados.email}</p>
+      <p><b>Idade:</b> ${dados.idade}</p>
+    `;
+
+    document.getElementById("voltar").onclick = () => window.location.href = "form.html";
+    document.getElementById("confirmar").onclick = () => {
+      localStorage.setItem("data.json", JSON.stringify(dados));
+      window.location.href = "index.html";
+    };
+  </script>
+</body>
+</html>

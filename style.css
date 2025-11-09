@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+  --roxo-escuro: #3a0ca3;
+  --roxo-claro: #7209b7;
+  --laranja: #ff8500;
+  --texto-claro: #fff;
+  --fundo: #1a1a1d;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: radial-gradient(circle at top left, var(--roxo-escuro), var(--fundo));
+  color: var(--texto-claro);
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.titulo {
+  font-family: 'Metal Mania', cursive;
+  font-size: 40px;
+  color: var(--laranja);
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px black;
+}
+
+form {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  width: 300px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #333;
+  color: white;
+}
+
+.btn {
+  background: linear-gradient(to right, var(--roxo-claro), var(--laranja));
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.erro {
+  color: #ff4444;
+  margin-top: 10px;
+}
+
+.img-rock {
+  width: 200px;
+  margin: 20px;
+}
